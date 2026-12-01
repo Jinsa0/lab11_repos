@@ -1,0 +1,3 @@
+BASIC is a classic language.
+Some symbols: B, A, S, I, C, and again BASIC!
+12345 abcdefg
